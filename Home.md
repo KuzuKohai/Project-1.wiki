@@ -1,4 +1,4 @@
-# Welcome to the Project-1 wiki!
+# Welcome to the Ashfaq_AddressBook!
 
 ## Section A:
 
@@ -6,6 +6,8 @@ State of System: The application as a whole does not working all together as I'm
 ![issues](https://github.com/KuzuKohai/Project-1/blob/main/issues.JPG)
 
 List of Classes: There are 4 total classes; AddressBookApplication that holds the simple application itself; AddressBook holds the functions that are used in the menu to create the address book, add entries, find entries, list entries, and load entries; AddressEntry hold the variables and way to access that information and placed into the Address book; and Menu is where the bulk of the application will be carried out, it holds the structure of the application.
+
+
 
 ## Section B:
 
