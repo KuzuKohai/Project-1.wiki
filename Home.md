@@ -22,6 +22,9 @@ currently do not have working screenshots of the project
 
 ## Section E:
 
+Here are the commits of this repository.
+![commits](https://github.com/KuzuKohai/Project-1/blob/main/commits.JPG)
+
 ## Section F:
 
 currently do not have a demonstration of the project
