@@ -14,7 +14,7 @@ currently do not have a javadoc yet for server account
 ## Section C:
 
 This UML diagram is incomplete.
-![uml](https://github.com/KuzuKohai/CS401-Project-1/blob/main/UML.JPG)
+![uml](https://github.com/KuzuKohai/Project-1/blob/main/UML.JPG)
 
 ## Section D:
 
